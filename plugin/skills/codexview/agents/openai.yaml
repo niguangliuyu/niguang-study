@@ -1,0 +1,6 @@
+interface:
+  display_name: "CodexView · 回复同步"
+  short_description: "Package replies for paired phones · 打包回复并同步到手机"
+  default_prompt: "Use $codexview to package my full reply and sync it to paired receivers. 打包完整回复并发送给已配对账号。"
+policy:
+  allow_implicit_invocation: false

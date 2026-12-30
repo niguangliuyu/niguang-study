@@ -1,0 +1,7 @@
+# Compose >= 2.24.4. Keep an existing web server on host port 80.
+services:
+  https:
+    ports: !override
+      - "443:443"
+    volumes:
+      - ./Caddyfile.ip.keep-http:/etc/caddy/Caddyfile:ro

@@ -1,0 +1,22 @@
+{
+    email {$CODEXVIEW_ACME_EMAIL}
+    # IP clients often omit TLS SNI; behind cloud NAT the local address differs.
+    default_sni {$CODEXVIEW_PUBLIC_IP}
+}
+
+https://{$CODEXVIEW_IP_HOST} {
+    tls {
+        issuer acme {
+            dir {$CODEXVIEW_ACME_DIRECTORY:https://acme-v02.api.letsencrypt.org/directory}
+            profile shortlived
+        }
+    }
+    request_body {
+        max_size 52428800
+    }
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+    }
+    reverse_proxy relay:8000
+}

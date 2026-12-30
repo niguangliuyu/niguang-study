@@ -1,0 +1,12 @@
+{
+  "name": "codexview-local",
+  "interface": { "displayName": "niguang Study · 随身书房" },
+  "plugins": [
+    {
+      "name": "codexview",
+      "source": { "source": "local", "path": "./plugin" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

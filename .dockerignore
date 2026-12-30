@@ -1,0 +1,8 @@
+*
+!relay/
+!relay/*.py
+!relay/requirements.txt
+!deploy/
+!deploy/Dockerfile
+**/__pycache__/
+relay/test_*.py

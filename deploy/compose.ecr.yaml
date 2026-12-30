@@ -1,0 +1,8 @@
+# Alternate distribution of the same Docker Official Images.
+services:
+  relay:
+    build:
+      args:
+        PYTHON_IMAGE: public.ecr.aws/docker/library/python:3.12-slim
+  https:
+    image: public.ecr.aws/docker/library/caddy:2.11.9

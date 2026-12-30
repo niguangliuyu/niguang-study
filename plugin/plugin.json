@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codexview",
+  "version": "0.4.0",
+  "description": "Save your final reply with attachments and optionally send it to paired phones. 打包完整回复，可同步到已配对手机。",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "CodexView · 回复同步",
+        "shortDescription": "Save replies for offline reading · 保存回答并同步到手机",
+        "longDescription": "Bundle the full answer, images and supported files into a .codexview archive. Sync to the paired list when configured. Use local-only mode to skip sending. 照常完成当前任务，将完整最终回复、图片及支持的附件打包并自动发送。直接复用电脑管理器已有登录与配对；失败时保留本地包并报告真实状态。",
+        "developerName": "niguang",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Use $codexview to complete my task, package the full final answer and its attachments, and sync to the paired receivers.",
+          "请使用 $codexview 正常完成我的任务，将完整最终回复和本次图片、支持的附件打包，按电脑管理器保存的配对名单自动发送。",
+          "Use $codexview to save this reply locally without uploading. 仅在本地保存，不上传。"
+        ],
+        "brandColor": "#47664B",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

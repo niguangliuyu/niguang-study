@@ -1,0 +1,10 @@
+{$CODEXVIEW_HOSTNAME} {
+    request_body {
+        max_size 52428800
+    }
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+    }
+    reverse_proxy relay:8000
+}
